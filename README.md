@@ -95,7 +95,6 @@ No. A zero is a sample result: none of the 131 surveyed households in Tharparkar
 
 ![Shares with 95% intervals](figures/q5_redesign_intervals.svg)
 
-### What the redesign shows and what it gives up (max 150 words)
+### What the redesign shows and what it gives up 
 
-*(Draft, rewrite in your own words.)*\
 The redesign is a dot plot of all 126 districts, sorted by share, with a 95% Wilson interval and a dot sized by number of households. It shows how uncertain each district is: the median interval is about 6 percentage points wide, and Kurram's is 23 points. Districts at exactly zero get intervals above zero, so the plot cannot be read as "none receive". Small-sample districts such as Sherani are visibly less certain, and provinces are separated by color, so the north-south pattern still appears. What it gives up is geography: neighbours cannot be seen next to each other, so spatial clusters, such as the Khyber Pakhtunkhwa cluster, are harder to spot. It also uses a simple Wilson interval, which ignores survey clustering and so understates uncertainty a little.
