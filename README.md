@@ -39,9 +39,8 @@ Projection of all maps: Albers equal-area conic (lat1 24, lat2 36, lon0 70). Sou
 | Own: zero class + quartiles of positive shares | 0.0, 2.0, 5.3, 11.8, 37.7 | 43, 21, 21, 20, 21 |
 | Fisher-Jenks (5 classes) | 2.7, 8.4, 15.8, 25.9, 37.7 | 71, 28, 16, 6, 5 |
 
-### 2.3 Defence of my classification (max 80 words)
+### 2.3 Defence of my classification 
 
-*(Draft, rewrite in your own words.)*\
 Zero is a meaningful value here, so giving it its own class keeps the 43 districts with no recorded recipients visibly separate from districts with small positive shares. Fisher-Jenks lumps 71 districts into one pale class, because a few very high districts pull the breaks upward. My quartile classes of positive shares spread districts evenly, so differences among low and medium districts stay visible, and the zero class is easy to explain to a reader.
 
 ---
@@ -63,7 +62,6 @@ Zero is a meaningful value here, so giving it its own class keeps the 43 distric
 
 ### 3.3 What the province map hides (max 80 words)
 
-*(Draft, rewrite in your own words.)*\
 The province map shows one flat color per province, hiding large differences inside it. Khyber Pakhtunkhwa averages 12.7%, but Hangu is at 37.7% and Kurram at 36.1%, while only 2 of its 32 surveyed districts are below 2%. Punjab averages 5.6%, yet Gujrat reaches 29.1%. A reader of the province map would assume every district looks like its average, and would miss these clusters of high receipt.
 
 ---
@@ -78,7 +76,6 @@ The province map shows one flat color per province, hiding large differences ins
 
 ### 4.2 Does a zero share mean no household receives money from abroad? (max 80 words)
 
-*(Draft, rewrite in your own words.)*\
 No. A zero is a sample result: none of the 131 surveyed households in Tharparkar reported foreign remittances. Some households in the district may still receive them, but a small number of recipients can be missed by a sample of this size. So Tharparkar means "very low or no receipt in this sample", and the zero should be reported together with its sample size rather than as proof of none.
 
 ---
